@@ -1,6 +1,3 @@
----
-
-```markdown
 # 🌙 Django Ramazan İmsakiyesi & Günlük Dua Uygulaması
 
 Bu proje, **Pardus ETAP 23** ve diğer Linux tabanlı sistemlerde eğitim materyali olarak kullanılmak üzere tasarlanmış, Django web çatısı ile geliştirilmiş dinamik bir imsakiye uygulamasıdır. Kullanıcılara Ramazan ayı boyunca vakit takibi yapma ve her güne özel bir dua/hadis okuma imkanı sunar.
@@ -57,9 +54,3 @@ Bu uygulama, öğrencilere Django'da **Context** aktarımını, **For döngüler
 ---
 **Hazırlayan:** [Nuri TIRAŞ](https://nuritiras.com.tr)  
 **Proje Amacı:** Pardus ETAP Django Eğitimleri
-
-```
-
----
-
-Bu `README.md` dosyasını projenizin ana dizinine ekleyebilirsiniz. Dosya içeriğine GitHub üzerinden doğrudan görsellerinizi de (ekran görüntülerini) eklememi ister misiniz?
