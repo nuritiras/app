@@ -1,5 +1,3 @@
-Projenizi GitHub veya diğer platformlarda profesyonel bir şekilde sergilemeniz için hazırladığım `README.md` dosyası aşağıdadır. Bu dosya, projenin amacını, kurulumunu ve kullanılan teknolojileri net bir şekilde açıklar.
-
 ---
 
 ```markdown
