@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa{% endblock %}
+
+{% block content %}
+    <p>Burası ana sayfa</p>
+    <p>İsim: {{ isim }}</p>
+    <p>Soyisim: {{ soyisim }}</p>
+    <p>Yaş: {{ yas }}</p>
+    
+    <p>Dersler:</p>
+    <ul>
+        {% for ders in dersler %}
+            <li>{{ ders }}</li>
+        {% endfor %}
+    </ul>
+
+{% endblock %}

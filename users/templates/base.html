@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Site{% endblock %}</title>
+</head>
+<body>
+
+<header>
+    <h1>Site Başlığı</h1>
+    {% load static %}
+
+<link rel="stylesheet" href="{% static 'style.css' %}">
+<img src="{% static 'nuri.jpg' %}">
+
+</header>
+
+{% block content %}
+{% endblock %}
+
+<footer>
+    <p>Tüm Hakları Saklıdır</p>
+</footer>
+
+</body>
+</html>

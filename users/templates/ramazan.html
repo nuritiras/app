@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ baslik }}</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f4f0; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 15px; border-top: 10px solid #2e7d32; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { color: #2e7d32; text-align: center; }
+        .quote-box { background: #e8f5e9; padding: 20px; border-left: 5px solid #1b5e20; font-style: italic; margin-bottom: 30px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; border: 1px solid #ddd; text-align: center; }
+        th { background-color: #2e7d32; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌙 {{ baslik }}</h1>
+        
+        <div class="quote-box">
+            <h3>Günün Mesajı</h3>
+            <p>{{ gunun_ayeti }}</p>
+        </div>
+
+        <h3>Örnek İmsakiye (İstanbul)</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Gün</th>
+                    <th>Sahur</th>
+                    <th>İftar</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for satir in imsakiye_listesi %}
+                <tr>
+                    <td>{{ satir.gun }}</td>
+                    <td>{{ satir.sahur }}</td>
+                    <td>{{ satir.iftar }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
