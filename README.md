@@ -44,9 +44,7 @@ Bu proje, **Pardus ETAP 23** ve diğer Linux tabanlı sistemlerde eğitim matery
     `http://127.0.0.1:8000/`
 
     <img width="1436" height="1109" alt="Ekran Resmi 2026-02-19 20 21 35" src="https://github.com/user-attachments/assets/4dad6867-307d-4b4b-af96-c36f5e22f944" />
-
     <img width="1436" height="1109" alt="Ekran Resmi 2026-02-19 20 30 30" src="https://github.com/user-attachments/assets/2e520a32-3b18-47de-abc1-eaa87f1e0be1" />
-
 
 ## 📁 Dosya Yapısı
 * `views.py`: Veri sözlüklerinin tanımlandığı ve mantıksal işlemlerin yapıldığı katman.
